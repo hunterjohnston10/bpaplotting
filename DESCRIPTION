@@ -1,0 +1,14 @@
+Package: bpaplotting
+Title: Plotting Functionalities for BPAs and PBoxes
+Version: 0.0.0.9000
+Authors@R: person("Hunter", "Johnston", email = "hjohnston7@gatech.edu", role = c("aut", "cre"))
+Description: Basic plotting library for Basic Probability Assignments and Probability Boxes.
+Depends: R (>= 3.5)
+License: LGPL
+Encoding: UTF-8
+LazyData: true
+Imports:
+  ggplot2,
+  ipptoolbox,
+  data.table
+RoxygenNote: 6.1.1
